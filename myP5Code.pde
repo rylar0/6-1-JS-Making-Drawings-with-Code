@@ -10,9 +10,14 @@ void draw(){
   fill(255,255,255,0);
   strokeWeight(3);
   
-  //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
-  ellipse(50,50,100,80);
+  //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here  
+ 
+ fill(255,255,255)
+  ellipse(195,100,80,80);
   
+  ellipse(195,200,120,120)
+  
+  ellipse(195, 340,160,160)
 
 }
 
